@@ -1,66 +1,17 @@
-# Welcome to Advanced Web Tools
+# Welcome to the AWT Framework Wiki
 
-AWT is a modular PHP framework for applications that execute on the server. Packages supply application behavior; the core coordinates their startup, routes requests, renders views, and delivers responses.
+Advanced Web Tools (AWT) is a modular PHP framework for building web applications from packages. The framework supplies the common machinery: routing, views, database access, events and file storage - while your packages provide application behavior.
 
-The guiding idea is simple: build a feature, connect its components, and let the framework execute it. You should be able to choose a useful organization for your application without modifying framework internals to create a controller or route.
+AWT Framework is the foundation on which an AWT CMS or standalone applications can be built. This checkout contains the framework and a local example application package; it does not contain a separate CMS distribution or an automatic CMS installation command. Installing the framework creates its core tables and configuration. Installing application packages gives the site its pages and features.
 
-## Read this wiki
+A **package** is a folder with a manifest and PHP entry point. A **runtime** runs that package's startup code and can connect smaller components. **Controllers** handle requests, **routes** connect URLs to actions, **views** produce HTML, and **models** represent database records. **Events** let packages communicate without calling each other's implementation. **Resources** locate files, while **storage** manages registered files and their ownership.
 
-- [Philosophy](https://github.com/Advanced-Web-Tools/Advanced-Web-Tools-Framework/wiki/Philosophy): why AWT exists and what its design tries to achieve.
-- [Architecture](https://github.com/Advanced-Web-Tools/Advanced-Web-Tools-Framework/wiki/Architecture): the components and the path from entry point to response.
-- [Core reference](https://github.com/Advanced-Web-Tools/Advanced-Web-Tools-Framework/wiki/Core-Reference): every framework class, interface, trait, enum, method, property, constant, and standalone function.
-- [Development](https://github.com/Advanced-Web-Tools/Advanced-Web-Tools-Framework/wiki/Development-Guides): application development, extension points, and framework contribution.
-- [Documentation maintenance](https://github.com/Advanced-Web-Tools/Advanced-Web-Tools-Framework/wiki/Development-Documentation): update the persistent reference when implementation changes.
+## Choose your starting point
 
-Start with [getting started](https://github.com/Advanced-Web-Tools/Advanced-Web-Tools-Framework/wiki/Development-Getting-Started), then follow [routing and controllers](https://github.com/Advanced-Web-Tools/Advanced-Web-Tools-Framework/wiki/Development-Routing-And-Controllers). Core pages explain declarations and local behavior; development guides show how those pieces work together.
+| Section | Start here when you want to… |
+| --- | --- |
+| [Installation Guide](Installation-Guide) | Set up PHP, MySQL and a web server, install AWT, and verify a working environment. |
+| [Developer Guide](Developer-Guide) | Build your first package, then add routes, templates, data and integrations. |
+| [Framework Internals](Framework-Internals) | Understand startup order, extend collaborators, or look up an exact API contract and implementation. |
 
-## What this documentation promises
-
-The reference describes the checked-in implementation. Native and legacy APIs are distinguished. Private and protected members are included for contributors, but are not promises of stable application APIs. Application packages, test fixtures, generated caches, and external vendor dependencies are outside the Core inventory. The integrated and customized BladeOne class is included.
-
-Code examples state their bootstrap/dependency assumptions. Database settings and credentials are not reproduced. Features mentioned as future work in the repository README are not presented as implemented behavior.
-
-## Example: a response produced on the server
-
-Inside a registered controller action, return a response and let the bootstrap send it:
-
-```php
-public function hello(array $params): \response\Response
-{
-    return \response\Response::make(200)
-        ->data(['greeting' => 'Hello ' . ($params['name'] ?? 'world')])
-        ->asJson();
-}
-```
-
-A route `/hello/{name}` supplies `$params['name']`. The browser receives a JSON response; the controller and application runtime remain on the server.
-
-## Browse the Core reference
-
-- [Administration](https://github.com/Advanced-Web-Tools/Advanced-Web-Tools-Framework/wiki/Core-Index-Administration)
-- [Bootstrap controllers](https://github.com/Advanced-Web-Tools/Advanced-Web-Tools-Framework/wiki/Core-Index-Bootstrap-Controllers)
-- [CLI](https://github.com/Advanced-Web-Tools/Advanced-Web-Tools-Framework/wiki/Core-Index-CLI)
-- [Context](https://github.com/Advanced-Web-Tools/Advanced-Web-Tools-Framework/wiki/Core-Index-Context)
-- [Controllers](https://github.com/Advanced-Web-Tools/Advanced-Web-Tools-Framework/wiki/Core-Index-Controllers)
-- [Legacy media data](https://github.com/Advanced-Web-Tools/Advanced-Web-Tools-Framework/wiki/Core-Index-Legacy-Media-Data)
-- [Database and schema](https://github.com/Advanced-Web-Tools/Advanced-Web-Tools-Framework/wiki/Core-Index-Database-And-Schema)
-- [Events](https://github.com/Advanced-Web-Tools/Advanced-Web-Tools-Framework/wiki/Core-Index-Events)
-- [Exceptions](https://github.com/Advanced-Web-Tools/Advanced-Web-Tools-Framework/wiki/Core-Index-Exceptions)
-- [Installation](https://github.com/Advanced-Web-Tools/Advanced-Web-Tools-Framework/wiki/Core-Index-Installation)
-- [Middleware](https://github.com/Advanced-Web-Tools/Advanced-Web-Tools-Framework/wiki/Core-Index-Middleware)
-- [Models](https://github.com/Advanced-Web-Tools/Advanced-Web-Tools-Framework/wiki/Core-Index-Models)
-- [Object creation](https://github.com/Advanced-Web-Tools/Advanced-Web-Tools-Framework/wiki/Core-Index-Object-Creation)
-- [Package metadata](https://github.com/Advanced-Web-Tools/Advanced-Web-Tools-Framework/wiki/Core-Index-Package-Metadata)
-- [Legacy packages](https://github.com/Advanced-Web-Tools/Advanced-Web-Tools-Framework/wiki/Core-Index-Legacy-Packages)
-- [Navigation](https://github.com/Advanced-Web-Tools/Advanced-Web-Tools-Framework/wiki/Core-Index-Navigation)
-- [Rendering](https://github.com/Advanced-Web-Tools/Advanced-Web-Tools-Framework/wiki/Core-Index-Rendering)
-- [HTTP responses](https://github.com/Advanced-Web-Tools/Advanced-Web-Tools-Framework/wiki/Core-Index-HTTP-Responses)
-- [Routing](https://github.com/Advanced-Web-Tools/Advanced-Web-Tools-Framework/wiki/Core-Index-Routing)
-- [Package execution](https://github.com/Advanced-Web-Tools/Advanced-Web-Tools-Framework/wiki/Core-Index-Package-Execution)
-- [Sessions](https://github.com/Advanced-Web-Tools/Advanced-Web-Tools-Framework/wiki/Core-Index-Sessions)
-- [Settings](https://github.com/Advanced-Web-Tools/Advanced-Web-Tools-Framework/wiki/Core-Index-Settings)
-- [Virtual filesystem](https://github.com/Advanced-Web-Tools/Advanced-Web-Tools-Framework/wiki/Core-Index-Virtual-Filesystem)
-- [Views](https://github.com/Advanced-Web-Tools/Advanced-Web-Tools-Framework/wiki/Core-Index-Views)
-- [Standalone functions](https://github.com/Advanced-Web-Tools/Advanced-Web-Tools-Framework/wiki/Core-Index-Standalone-Functions)
-
-[Publishing and maintaining this wiki](https://github.com/Advanced-Web-Tools/Advanced-Web-Tools-Framework/wiki/Publishing-the-Wiki).
+These pages describe the inspected implementation, AWT **27.0.0**. [Known discrepancies](Documentation-Discrepancies) explains where README claims, comments or incomplete code differ from current behavior. [Verification](Documentation-Verification) records what was checked and what still requires a real deployment.

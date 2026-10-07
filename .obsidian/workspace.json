@@ -1,0 +1,220 @@
+{
+  "main": {
+    "id": "9ef27ea9d10675c3",
+    "type": "split",
+    "children": [
+      {
+        "id": "14665dc0aefd6858",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "4d723f6183954358",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Internals-Settings.md",
+                "mode": "preview",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Internals-Settings"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "3212a2a28b328a61",
+    "type": "split",
+    "children": [
+      {
+        "id": "f1b7fa82b0a43af5",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "a6fe11af0169e51e",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {
+                "sortOrder": "alphabetical",
+                "autoReveal": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-folder-closed",
+              "title": "Files"
+            }
+          },
+          {
+            "id": "5804ed36b28f1805",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "",
+                "matchingCase": false,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical"
+              },
+              "icon": "lucide-search",
+              "title": "Search"
+            }
+          },
+          {
+            "id": "ff0693cde2c253a5",
+            "type": "leaf",
+            "state": {
+              "type": "bookmarks",
+              "state": {
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-bookmark",
+              "title": "Bookmarks"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300
+  },
+  "right": {
+    "id": "41a19321e09db23b",
+    "type": "split",
+    "children": [
+      {
+        "id": "6ae2395591e497ae",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "38d5f5b656590101",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "file": "Internals-Settings.md",
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical",
+                "showSearch": false,
+                "searchQuery": "",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-coming-in",
+              "title": "Backlinks"
+            }
+          },
+          {
+            "id": "c0fdb411d06c0675",
+            "type": "leaf",
+            "state": {
+              "type": "outgoing-link",
+              "state": {
+                "file": "Internals-Settings.md",
+                "linksCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-going-out",
+              "title": "Outgoing links"
+            }
+          },
+          {
+            "id": "b35966d89aefddb8",
+            "type": "leaf",
+            "state": {
+              "type": "tag",
+              "state": {
+                "sortOrder": "frequency",
+                "useHierarchy": true,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-tags",
+              "title": "Tags"
+            }
+          },
+          {
+            "id": "f3da56a21959749c",
+            "type": "leaf",
+            "state": {
+              "type": "all-properties",
+              "state": {
+                "sortOrder": "frequency",
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-archive",
+              "title": "All properties"
+            }
+          },
+          {
+            "id": "cbfed5e33f07d1b9",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {
+                "file": "Internals-Settings.md",
+                "followCursor": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-list",
+              "title": "Outline"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300,
+    "collapsed": true
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "switcher:Open quick switcher": false,
+      "graph:Open graph view": false,
+      "canvas:Create new canvas": false,
+      "daily-notes:Open today's daily note": false,
+      "templates:Insert template": false,
+      "command-palette:Open command palette": false,
+      "bases:Create new base": false
+    }
+  },
+  "active": "4d723f6183954358",
+  "lastOpenFiles": [
+    "Internals-Setting-Config.md",
+    "Internals-Settings.md",
+    "Framework-Internals.md",
+    "Internals-Responses.md",
+    "Internals-Identity.md",
+    "Internals-Runtime.md",
+    "Internals-Packages.md",
+    "Internals-Storage.md",
+    "Internals-Installation.md",
+    "Internals-Models.md",
+    "Internals-Bootstrap.md",
+    "Internals-Database-Configuration.md",
+    "Internals-Bootstrap-Boot.md",
+    "Internals-Awt_src-Functions-Awt_autoLoader.md",
+    "Internals-Awt_src-Functions-ErrorHandler.md",
+    "Internals-Awt_data-Config-Awt_dirMap.md",
+    "Internals-Awt_data-Config-Awt_config.md",
+    "Internals-Awt.md",
+    "Developer-Guide-Views-and-Resources.md",
+    "Developer-Guide-Configuration-and-CLI.md",
+    "Developer-Guide-Database-and-Models.md",
+    "Developer-Guide-Events-and-Objects.md",
+    "Developer-Guide-Package-Lifecycle.md",
+    "Developer-Guide-Package-Structure.md",
+    "Developer-Guide-First-Package.md",
+    "Internals-Object-ObjectFactory.md"
+  ]
+}
