@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Architecture.md",
+                "file": "_Footer.md",
                 "mode": "preview",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Architecture"
+              "title": "_Footer"
             }
           }
         ]
@@ -99,7 +99,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "Architecture.md",
+                "file": "_Footer.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -118,7 +118,7 @@
             "state": {
               "type": "outgoing-link",
               "state": {
-                "file": "Architecture.md",
+                "file": "_Footer.md",
                 "linksCollapsed": false,
                 "unlinkedCollapsed": true
               },
@@ -161,7 +161,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "Architecture.md",
+                "file": "_Footer.md",
                 "followCursor": false,
                 "showSearch": false,
                 "searchQuery": ""
@@ -190,9 +190,10 @@
   },
   "active": "4d723f6183954358",
   "lastOpenFiles": [
+    "Architecture.md",
+    "_Footer.md",
     "Home.md",
     "Philosophy.md",
-    "Architecture.md",
     "_Sidebar.md",
     "Internals-Settings.md",
     "Internals-Setting-Config.md",
@@ -214,7 +215,6 @@
     "Internals-Awt.md",
     "Developer-Guide-Views-and-Resources.md",
     "Developer-Guide-Configuration-and-CLI.md",
-    "Developer-Guide-Database-and-Models.md",
-    "Developer-Guide-Events-and-Objects.md"
+    "Developer-Guide-Database-and-Models.md"
   ]
 }
