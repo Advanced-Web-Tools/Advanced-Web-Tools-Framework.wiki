@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Internals-Settings.md",
+                "file": "Architecture.md",
                 "mode": "preview",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Internals-Settings"
+              "title": "Architecture"
             }
           }
         ]
@@ -83,7 +83,7 @@
       }
     ],
     "direction": "horizontal",
-    "width": 300
+    "width": 324.14453125
   },
   "right": {
     "id": "41a19321e09db23b",
@@ -99,7 +99,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "Internals-Settings.md",
+                "file": "Architecture.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -118,7 +118,7 @@
             "state": {
               "type": "outgoing-link",
               "state": {
-                "file": "Internals-Settings.md",
+                "file": "Architecture.md",
                 "linksCollapsed": false,
                 "unlinkedCollapsed": true
               },
@@ -161,7 +161,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "Internals-Settings.md",
+                "file": "Architecture.md",
                 "followCursor": false,
                 "showSearch": false,
                 "searchQuery": ""
@@ -190,8 +190,12 @@
   },
   "active": "4d723f6183954358",
   "lastOpenFiles": [
-    "Internals-Setting-Config.md",
+    "Home.md",
+    "Philosophy.md",
+    "Architecture.md",
+    "_Sidebar.md",
     "Internals-Settings.md",
+    "Internals-Setting-Config.md",
     "Framework-Internals.md",
     "Internals-Responses.md",
     "Internals-Identity.md",
@@ -211,10 +215,6 @@
     "Developer-Guide-Views-and-Resources.md",
     "Developer-Guide-Configuration-and-CLI.md",
     "Developer-Guide-Database-and-Models.md",
-    "Developer-Guide-Events-and-Objects.md",
-    "Developer-Guide-Package-Lifecycle.md",
-    "Developer-Guide-Package-Structure.md",
-    "Developer-Guide-First-Package.md",
-    "Internals-Object-ObjectFactory.md"
+    "Developer-Guide-Events-and-Objects.md"
   ]
 }

@@ -6,6 +6,8 @@ AWT Framework is the foundation on which an AWT CMS or standalone applications c
 
 A **package** is a folder with a manifest and PHP entry point. A **runtime** runs that package's startup code and can connect smaller components. **Controllers** handle requests, **routes** connect URLs to actions, **views** produce HTML, and **models** represent database records. **Events** let packages communicate without calling each other's implementation. **Resources** locate files, while **storage** manages registered files and their ownership.
 
+Read the [framework philosophy](Philosophy) for the ideas behind AWT, and the [architecture overview](Architecture) to see how its parts work together.
+
 ## Choose your starting point
 
 | Section | Start here when you want to… |

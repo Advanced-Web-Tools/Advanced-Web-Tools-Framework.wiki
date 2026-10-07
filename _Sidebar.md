@@ -1,5 +1,8 @@
 [AWT Framework Wiki](Home)
 
+- [Framework philosophy](Philosophy)
+- [Architecture overview](Architecture)
+
 **Installation Guide**
 
 - [Installation and verification](Installation-Guide)
