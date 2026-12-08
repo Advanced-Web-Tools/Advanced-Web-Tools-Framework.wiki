@@ -2,9 +2,9 @@
 
 [Home](Home) · [Developer Guide](Developer-Guide) · [Framework Internals](Framework-Internals)
 
-AWT follows a simple idea: **build your application from packages, while keeping application code separate from the framework core.**
+Build the application you want to ship. Your package defines what users can do, the rules that govern those actions, and what they see. AWT runs the package and provides shared services for routing, rendering, database access, and file storage. The administrator configures those services for the installation, and your application uses them through AWT’s APIs.
 
-The framework provides common tools for routing requests, rendering pages, accessing databases and managing files. Packages use those tools to give an application its features.
+For example, a task management app defines how tasks are created, assigned, and completed. It uses AWT to route requests and store tasks. An administrator can install the app on a compatible AWT instance through the Store.
 
 ## Organize around features
 
@@ -24,13 +24,17 @@ The goal is to add or change features through package code whenever the existing
 
 Packages declare their dependencies so the framework can check compatibility and run required packages first. Within a package, runtimes prepare services, register controllers and routes, or connect other runtime components.
 
-Packages can also cooperate through events and shared objects. An event announces something that happened; a shared object makes a service or value available to other components. These mechanisms help packages work together without putting all their behavior into one place.
+When applications work together, they can depend on public interfaces, shared services, or events. A task management app can publish an event when a task is completed. An optional reporting app can listen for that event and update its reports. The task app works with or without the reporting app installed, and the reporting app only needs to know what the event contains.
 
 ## Separate responsibilities
 
 Routes connect URLs to controller actions. Controllers handle requests, views present information, and models or repositories work with stored data. Runtimes organize startup rather than handling every request themselves.
 
 These boundaries are useful because each part has a job that can be understood and changed on its own. They are a guide to organizing your application, not a requirement to create a separate package for every class.
+
+## Build and distribute a package
+
+Ship your application as a ZIP that a user can install through AWT. If the application uses PHP libraries, declare them in its `composer.json`, run Composer when preparing the release, and include the generated `vendor/` directory in the ZIP. Composer prepares the libraries your application uses. AWT installs the application and runs it on the target instance.
 
 ## Choose the application you need
 
